@@ -1,0 +1,1 @@
+Hola LBS es una Asociación de Ayuda a personas con escasos recursos economicos, para paliar en la medida de lo posible las necesidades primarias elementales de las personas con riesgo de exclusión social.# ## ### _**_[La Buena Semilla Web](www.labuenasemillasce.com)_**_
